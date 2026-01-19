@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "935355648799",
+    "project_id": "manvifishingclub",
+    "storage_bucket": "manvifishingclub.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:935355648799:android:99a3fe69f7849f34a53e2a",
+        "android_client_info": {
+          "package_name": "com.elevatemyskill.ems"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "935355648799-sb532ac53rm6vjhek37scfikr4kdga0v.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDycNZzOUmFYd4HoisWaIQEYw2-H9FM52s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "935355648799-sb532ac53rm6vjhek37scfikr4kdga0v.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:935355648799:android:e18c33410af216c8a53e2a",
+        "android_client_info": {
+          "package_name": "com.example.kartly_gift"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "935355648799-sb532ac53rm6vjhek37scfikr4kdga0v.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDycNZzOUmFYd4HoisWaIQEYw2-H9FM52s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "935355648799-sb532ac53rm6vjhek37scfikr4kdga0v.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
